@@ -85,9 +85,9 @@ window.INVITATION_CONFIG = {
   },
   events: [
     { id: 'mehndi',        title: 'Mehndi',                  start: '2027-01-21T11:00:00+05:30', end: null, venue: 'Home' },
+    { id: 'mayra',         title: 'Mayra',                   start: '2027-01-22T12:00:00+05:30', end: null, venue: 'Badhal Heritage Resort, Jaipur' },
     { id: 'ring-sangeet',  title: 'Ring Ceremony & Sangeet', start: '2027-01-22T16:00:00+05:30', end: null, timeSuffix: 'onwards', venue: 'Badhal Heritage Resort, Jaipur' },
     { id: 'haldi',         title: 'Haldi',                   start: '2027-01-23T10:00:00+05:30', end: null, venue: 'Badhal Heritage Resort, Jaipur' },
-    { id: 'mayra',         title: 'Mayra',                   start: '2027-01-23T15:00:00+05:30', end: null, venue: 'Badhal Heritage Resort, Jaipur' },
     { id: 'wedding',       title: 'Wedding',                 start: '2027-01-23T18:00:00+05:30', end: null, venue: 'Badhal Heritage Resort, Jaipur' },
     { id: 'reception',     title: 'Reception',               start: '2027-01-23T20:00:00+05:30', end: null, venue: 'Badhal Heritage Resort, Jaipur' }
   ],
